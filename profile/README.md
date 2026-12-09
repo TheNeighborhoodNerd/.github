@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/neighborhood-nerd.png" alt="The Neighborhood Nerd logo: a pair of glasses" width="120">
+  <img src="images/neighborhood-nerd-wordmark.png" alt="The Neighborhood Nerd, written in circuit-board letters" width="480">
 </p>
 
 # The Neighborhood Nerd
