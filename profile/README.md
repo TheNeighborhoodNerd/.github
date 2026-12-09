@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/neighborhood-nerd.png" alt="The Neighborhood Nerd logo: a pair of glasses" width="120">
+  <img src="images/neighborhood-nerd-n.png" alt="The Neighborhood Nerd logo: a cream N on a blue square" width="120">
 </p>
 
 # The Neighborhood Nerd
