@@ -5,7 +5,6 @@
 # The Neighborhood Nerd
 
 Privacy-first tech help and open-source tools for running your own servers.
-Website: [theneighborhoodnerd.net](https://theneighborhoodnerd.net)
 
 ## Bottleship
 
